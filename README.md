@@ -2,6 +2,8 @@
 
 See how much GPU memory is free without leaving a DeepSeek Harness conversation. Click the status line under the composer or open **Resources** in the left menu to inspect the host, then sort processes by CPU, resident memory or NVIDIA compute memory.
 
+![Resources below the chat composer showing 0% GPU usage, 13.8 GiB VRAM free, 2% CPU usage and 18% RAM usage](docs/resource-strip.png)
+
 ## Install from source
 
 Use a trusted single-owner Linux host with DSH Web **0.2.2-rc.5** and Node.js 24. Other DSH versions are untested. The host needs procfs and system Python 3 with psutil. On Debian or Ubuntu, install `python3-psutil` with your package manager. Verify the same interpreter the plugin uses:
