@@ -4,6 +4,10 @@ See how much GPU memory is free without leaving a DeepSeek Harness conversation.
 
 ![Resources below the chat composer showing 0% GPU usage, 13.8 GiB VRAM free, 2% CPU usage and 18% RAM usage](docs/resource-strip.png)
 
+On mobile, the dashboard shows the DSH host’s resources, not the phone’s.
+
+<img src="docs/dashboard-mobile.png" width="380" alt="Mobile Resources dashboard showing GPU load, VRAM, temperature, host memory, storage and recent GPU and CPU activity">
+
 ## Install from source
 
 Use a trusted single-owner Linux host with DSH Web **0.2.2-rc.5** and Node.js 24. Other DSH versions are untested. The host needs procfs and system Python 3 with psutil. On Debian or Ubuntu, install `python3-psutil` with your package manager. Verify the same interpreter the plugin uses:
