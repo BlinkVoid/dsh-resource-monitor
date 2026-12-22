@@ -1,0 +1,1 @@
+{"meta":{"title":"DSH: Resource Monitor","description":"Open Resources in the left menu or select the status line in chat. Shows Linux host metrics and process names and IDs to connected users. Requires system Python with psutil; NVIDIA is optional. Read-only, no external reporting. Disable to stop sampling."}}

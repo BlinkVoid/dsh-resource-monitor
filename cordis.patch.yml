@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-resource-monitor
+      name: 'dsh-resource-monitor'
+      config: {}
